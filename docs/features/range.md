@@ -81,4 +81,4 @@ sidebar_position: 2
 
 ![除外リストの小窓。ドロップ枠にGameObjectを落とすとRenderer単位で並ぶ。パネルのボタンには件数が出る](/img/tocolo/fig8.png)
 
-Inspectorの「選択しないRenderer」でも、同じ一覧を編集できます。
+Inspectorの「除外リスト」でも、同じ一覧を編集できます。
